@@ -1774,12 +1774,20 @@ figure {
   }
 }
 
+/* Cada item mantém a própria largura: a lista rola, as pílulas não encolhem */
+.subnav__list > li {
+  display: flex;
+  flex: 0 0 auto;
+}
+
 .subnav__link {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: var(--space-2);
-  min-height: 44px;
+  height: 44px;
   padding: 0 var(--space-4);
+  line-height: 1;
   border: 1px solid var(--line);
   border-radius: 999px;
   background: var(--paper);
@@ -1794,6 +1802,13 @@ figure {
   width: 18px;
   height: 18px;
   color: var(--sun-deep);
+}
+
+/* Corta o espaço acima/abaixo das letras: o texto fica centrado
+   pela altura das maiúsculas, alinhado ao ícone (navegadores novos) */
+.subnav__link span {
+  display: block;
+  text-box: trim-both cap alphabetic;
 }
 
 .subnav__link.is-active {
