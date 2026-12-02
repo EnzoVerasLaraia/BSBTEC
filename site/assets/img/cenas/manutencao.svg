@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Painel solar sendo limpo com rodo">
+  <!-- Cena: limpeza técnica de um painel (faixa clara = área já limpa) -->
+  <style>
+    .ln   { fill: none; stroke: #241d17; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    .pv   { fill: #2b3550; stroke: #241d17; stroke-width: 1.6; stroke-linejoin: round; }
+    .pvg  { fill: none; stroke: #6a7799; stroke-width: 1; }
+    .dust { fill: #c9b69a; opacity: .55; }
+    .shine{ fill: #ffffff; opacity: .22; }
+    .tool { fill: none; stroke: #241d17; stroke-linecap: round; }
+    .drop { fill: #8fb3d9; }
+    .sun  { fill: #eb8514; }
+    .halo { fill: #eb8514; opacity: .18; }
+  </style>
+
+  <!-- Sol -->
+  <circle class="halo" cx="86" cy="60" r="38"/>
+  <circle class="sun"  cx="86" cy="60" r="22"/>
+
+  <!-- Suportes e chão -->
+  <path class="ln" d="M96 236 V262 M268 236 V262 M30 262 H370"/>
+
+  <!-- Painel -->
+  <polygon class="pv" points="70,236 290,236 330,120 110,120"/>
+  <path class="pvg" d="M125 236 165 120 M180 236 220 120 M235 236 275 120 M90 178 H310"/>
+
+  <!-- Poeira na parte ainda não limpa -->
+  <circle class="dust" cx="250" cy="150" r="5"/>
+  <circle class="dust" cx="272" cy="176" r="4"/>
+  <circle class="dust" cx="236" cy="206" r="6"/>
+  <circle class="dust" cx="290" cy="138" r="3"/>
+  <circle class="dust" cx="258" cy="224" r="4"/>
+
+  <!-- Faixa limpa -->
+  <polygon class="shine" points="150,236 196,236 236,120 190,120"/>
+
+  <!-- Rodo -->
+  <path class="tool" stroke-width="4" d="M312 34 L262 108"/>
+  <path class="tool" stroke-width="9" d="M240 100 L284 120"/>
+
+  <!-- Gotas -->
+  <circle class="drop" cx="214" cy="98" r="4"/>
+  <circle class="drop" cx="226" cy="84" r="3"/>
+  <circle class="drop" cx="204" cy="82" r="2.5"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Casa com painéis solares no telhado">
+  <!-- Cena: residência com sistema fotovoltaico no telhado -->
+  <style>
+    .ln  { fill: none; stroke: #241d17; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    .bd  { fill: #fffdf9; stroke: #241d17; stroke-width: 1.6; stroke-linejoin: round; }
+    .pv  { fill: #2b3550; stroke: #241d17; stroke-width: 1.6; stroke-linejoin: round; }
+    .pvg { fill: none; stroke: #6a7799; stroke-width: 1; }
+    .sun { fill: #eb8514; }
+    .halo{ fill: #eb8514; opacity: .18; }
+  </style>
+
+  <!-- Sol -->
+  <circle class="halo" cx="322" cy="70" r="42"/>
+  <circle class="sun"  cx="322" cy="70" r="24"/>
+
+  <!-- Chaminé (atrás do telhado) -->
+  <rect class="bd" x="236" y="78" width="14" height="26"/>
+
+  <!-- Corpo da casa e telhado -->
+  <rect class="bd" x="100" y="150" width="180" height="102"/>
+  <polygon class="bd" points="80,152 124,96 256,96 300,152"/>
+
+  <!-- Painéis no telhado -->
+  <polygon class="pv" points="132,104 248,104 272,144 108,144"/>
+  <path class="pvg" d="M161 104 149 144 M190 104 190 144 M219 104 231 144 M120 124 H260"/>
+
+  <!-- Porta e janelas -->
+  <rect class="bd" x="176" y="196" width="28" height="56"/>
+  <rect class="bd" x="120" y="174" width="36" height="30"/>
+  <rect class="bd" x="224" y="174" width="36" height="30"/>
+  <path class="ln" d="M138 174 V204 M242 174 V204"/>
+
+  <!-- Chão e vegetação -->
+  <path class="ln" d="M24 252 H376"/>
+  <path class="ln" d="M58 252 c0-16 8-26 16-26 s16 10 16 26"/>
+  <path class="ln" d="M306 252 c0-12 6-20 12-20 s12 8 12 20"/>
+</svg>

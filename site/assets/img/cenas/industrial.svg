@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Galpão industrial com painéis solares no telhado em shed">
+  <!-- Cena: galpão com telhado em shed (dente de serra) coberto por painéis -->
+  <style>
+    .ln  { fill: none; stroke: #241d17; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    .bd  { fill: #fffdf9; stroke: #241d17; stroke-width: 1.6; stroke-linejoin: round; }
+    .pvs { fill: none; stroke: #2b3550; stroke-width: 8; stroke-linecap: butt; }
+    .pv  { fill: #2b3550; stroke: #241d17; stroke-width: 1.6; stroke-linejoin: round; }
+    .sun { fill: #eb8514; }
+    .halo{ fill: #eb8514; opacity: .18; }
+  </style>
+
+  <!-- Sol -->
+  <circle class="halo" cx="70" cy="56" r="38"/>
+  <circle class="sun"  cx="70" cy="56" r="22"/>
+
+  <!-- Chaminé -->
+  <rect class="bd" x="334" y="78" width="16" height="64"/>
+
+  <!-- Galpão -->
+  <path class="bd" d="M40 252 V140 L100 104 V140 L160 104 V140 L220 104 V140 L280 104 V140 H360 V252 Z"/>
+
+  <!-- Painéis sobre as águas do shed -->
+  <path class="pvs" d="M46 132 L98 101 M106 132 L158 101 M166 132 L218 101 M226 132 L278 101"/>
+  <polygon class="pv" points="286,138 324,138 330,122 292,122"/>
+
+  <!-- Portões -->
+  <rect class="bd" x="104" y="194" width="58" height="58"/>
+  <rect class="bd" x="236" y="194" width="58" height="58"/>
+  <path class="ln" d="M104 208 H162 M104 222 H162 M104 236 H162 M236 208 H294 M236 222 H294 M236 236 H294"/>
+
+  <!-- Chão -->
+  <path class="ln" d="M20 252 H380"/>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Propriedade rural com painéis solares em solo">
+  <!-- Cena: usina em solo ao lado de um galpão rural e lavoura -->
+  <style>
+    .ln  { fill: none; stroke: #241d17; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    .fd  { fill: none; stroke: #241d17; stroke-width: 1.2; stroke-linecap: round; opacity: .35; }
+    .bd  { fill: #fffdf9; stroke: #241d17; stroke-width: 1.6; stroke-linejoin: round; }
+    .pv  { fill: #2b3550; stroke: #241d17; stroke-width: 1.6; stroke-linejoin: round; }
+    .pvg { fill: none; stroke: #6a7799; stroke-width: 1; }
+    .sun { fill: #eb8514; }
+    .halo{ fill: #eb8514; opacity: .18; }
+  </style>
+
+  <!-- Sol -->
+  <circle class="halo" cx="326" cy="64" r="40"/>
+  <circle class="sun"  cx="326" cy="64" r="23"/>
+
+  <!-- Estruturas de solo: pés -->
+  <path class="ln" d="M58 200 V236 M128 200 V236 M178 200 V236 M248 200 V236"/>
+
+  <!-- Mesas de painéis -->
+  <polygon class="pv" points="40,200 140,200 152,168 52,168"/>
+  <polygon class="pv" points="160,200 260,200 272,168 172,168"/>
+  <path class="pvg" d="M65 200 77 168 M90 200 102 168 M115 200 127 168 M46 184 H146
+                       M185 200 197 168 M210 200 222 168 M235 200 247 168 M166 184 H266"/>
+
+  <!-- Galpão rural -->
+  <polygon class="bd" points="284,236 284,170 320,142 356,170 356,236"/>
+  <rect class="bd" x="304" y="196" width="32" height="40"/>
+  <path class="ln" d="M304 196 336 236 M336 196 304 236"/>
+
+  <!-- Terreno e lavoura -->
+  <path class="ln" d="M20 236 H380"/>
+  <path class="fd" d="M20 252 Q200 242 380 252 M20 268 Q200 256 380 268 M20 284 Q200 270 380 284"/>
+</svg>

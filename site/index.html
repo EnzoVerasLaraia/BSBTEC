@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BSBtec Solar | Energia solar em Brasília e Entorno</title>
+  <meta name="description" content="Projetos de energia solar sob medida para casas, empresas, indústrias e propriedades rurais em Brasília e Entorno. Reduza até 95% da conta de luz. Financiamento em até 60x.">
+  <meta name="theme-color" content="#f8f5ef">
+
+  <!-- Compartilhamento em redes sociais -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="BSBtec Solar | Energia solar em Brasília e Entorno">
+  <meta property="og:description" content="Reduza até 95% da sua conta de luz com um projeto de energia solar sob medida.">
+  <meta property="og:image" content="assets/img/logo-bsbtec.png">
+
+  <link rel="icon" type="image/png" href="assets/img/logo-simbolo.png">
+
+  <!-- Fonte: Archivo variável (largura + peso), usada em títulos e textos -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Dados estruturados para o Google (negócio local) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "BSBtec Solar",
+    "description": "Solução em energia renovável: projetos de energia solar residencial, comercial, industrial e rural.",
+    "telephone": "+55 61 99989-8747",
+    "areaServed": "Brasília – DF e Entorno",
+    "address": { "@type": "PostalAddress", "addressLocality": "Brasília", "addressRegion": "DF", "addressCountry": "BR" },
+    "openingHours": ["Mo-Fr 08:00-18:00", "Sa 08:00-12:00"],
+    "sameAs": ["https://www.instagram.com/bsbtecsolar/"]
+  }
+  </script>
+
+  <!-- Scripts com defer: rodam depois que o HTML é lido, sem travar a página -->
+  <script src="js/main.js" defer></script>
+  <script src="js/home.js" defer></script>
+</head>
+
+<body>
+  <!-- ======================================================================
+       SPRITE DE ÍCONES
+       Todos os ícones da página vêm daqui (traço único e consistente).
+       Uso: <svg class="icon"><use href="#i-nome"></use></svg>
+       ====================================================================== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 10v11h16V10"/><path d="M3 4h18l1 5a3 3 0 0 1-5 1.5A3 3 0 0 1 12 11a3 3 0 0 1-5-.5A3 3 0 0 1 2 9Z"/><path d="M10 21v-5h4v5"/></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V10l6 4v-4l6 4V4h4v17Z"/><path d="M2 21h20"/><path d="M7 18h2M12 18h2"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9"/><path d="M12 12C12 8 9 5 4 5c0 4 3 7 8 7Z"/><path d="M12 14c0-3.5 2.5-6 7-6 0 3.5-2.5 6-7 6Z"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5Z"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.59-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.42.25-.69.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35Zm-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88Zm8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41Z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ======================================================================
+       CABEÇALHO
+       ====================================================================== -->
+  <header class="site-header" data-header>
+    <div class="shell site-header__inner">
+      <a class="brand" href="index.html" aria-label="BSBtec Solar, página inicial">
+        <img src="assets/img/logo-bsbtec.png" alt="BSBtec Solar" width="560" height="137">
+      </a>
+
+      <!-- Navegação desktop -->
+      <nav class="nav" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html" aria-current="page">Início</a></li>
+          <li><a class="nav__link" href="solucoes.html">Soluções</a></li>
+          <li><a class="nav__link" href="#simulador">Simulador</a></li>
+          <li><a class="nav__link" href="#clientes">Clientes</a></li>
+          <li><a class="nav__link" href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--primary site-header__cta" href="#contato">Orçamento grátis</a>
+
+      <!-- Botão do menu mobile -->
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+        <span class="sr-only">Abrir menu</span>
+        <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menu mobile em tela cheia -->
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu inert>
+    <nav aria-label="Menu mobile">
+      <ul class="mobile-menu__list">
+        <li><a href="index.html">Início <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></li>
+        <li><a href="solucoes.html">Soluções <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></li>
+        <li><a href="#simulador">Simulador <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></li>
+        <li><a href="#clientes">Clientes <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></li>
+        <li><a href="#contato">Contato <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__footer">
+      <a class="btn btn--primary btn--block" href="#contato">Pedir orçamento grátis</a>
+      <p>Seg a sex, 08h às 18h · Sáb, 08h às 12h · (61) 99989-8747</p>
+    </div>
+  </div>
+
+  <main id="conteudo">
+
+    <!-- ====================================================================
+         HERO
+         O vídeo de fundo fica em videos/hero.mp4. Se o arquivo não existir,
+         aparece um fundo "amanhecer" em CSS no lugar.
+         ==================================================================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__frame">
+        <video class="hero__video" autoplay muted loop playsinline preload="metadata" aria-hidden="true" data-hero-video>
+          <source src="videos/hero.mp4" type="video/mp4">
+        </video>
+        <div class="hero__scrim" aria-hidden="true"></div>
+
+        <div class="hero__content">
+          <div>
+            <p class="hero__place">
+              <svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>
+              Brasília – DF e Entorno
+            </p>
+
+            <h1 class="h1 hero__title" id="hero-title">
+              <span class="hero__line"><span>Conta de luz alta?</span></span>
+              <span class="hero__line"><span>Transforme o sol</span></span>
+              <span class="hero__line"><span>em <em>economia real.</em></span></span>
+            </h1>
+
+            <p class="lead hero__lead">
+              Projetos de energia solar sob medida para casas, empresas, indústrias e propriedades rurais.
+              Reduza até 95% da sua conta de luz e comece a economizar já no primeiro mês.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#simulador">
+                Simular minha economia
+                <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </a>
+              <a class="btn btn--light" href="#contato">Pedir orçamento grátis</a>
+            </div>
+          </div>
+
+          <!-- Widget: posição real do sol em Brasília agora (calculada em js/home.js) -->
+          <aside class="sunpath" aria-label="Posição do sol em Brasília agora" data-sunpath>
+            <div class="sunpath__now">
+              <span>Agora em Brasília</span>
+              <span class="sunpath__clock num" data-sun-clock>--:--</span>
+            </div>
+
+            <svg class="sunpath__svg" viewBox="0 0 240 112" aria-hidden="true">
+              <line class="sunpath__horizon" x1="0" y1="100" x2="240" y2="100"/>
+              <path class="sunpath__track" d="M14 100 A106 86 0 0 1 226 100"/>
+              <path class="sunpath__progress" d="M14 100 A106 86 0 0 1 226 100" pathLength="100" stroke-dasharray="0 100" data-sun-progress/>
+              <circle class="sunpath__glow" cx="14" cy="100" r="15" data-sun-glow/>
+              <circle class="sunpath__sun" cx="14" cy="100" r="7" data-sun-dot/>
+            </svg>
+
+            <p class="sunpath__status" data-sun-status>Calculando a posição do sol…</p>
+
+            <div class="sunpath__times num">
+              <span>Nascer <b data-sun-rise>--:--</b></span>
+              <span>Pôr do sol <b data-sun-set>--:--</b></span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ====================================================================
+         SEGMENTOS (ABAS)
+         As abas trocam só quando a pessoa clica. Sem rotação automática.
+         ==================================================================== -->
+    <section class="section" id="segmentos" aria-labelledby="segmentos-title">
+      <div class="shell">
+        <div class="section-head">
+          <h2 class="h2" id="segmentos-title">Um projeto para cada tipo de consumo</h2>
+          <p>Casa, comércio, indústria ou fazenda: cada perfil gasta energia de um jeito. Dimensionamos o sistema a partir da sua conta, não de um kit pronto.</p>
+        </div>
+
+        <div class="tablist" role="tablist" aria-label="Tipos de projeto" data-tabs>
+          <button class="tab" type="button" role="tab" id="tab-residencial" aria-controls="panel-residencial" aria-selected="true">
+            <svg class="icon" aria-hidden="true"><use href="#i-home"></use></svg> Residencial
+          </button>
+          <button class="tab" type="button" role="tab" id="tab-comercial" aria-controls="panel-comercial" aria-selected="false" tabindex="-1">
+            <svg class="icon" aria-hidden="true"><use href="#i-store"></use></svg> Comercial
+          </button>
+          <button class="tab" type="button" role="tab" id="tab-industrial" aria-controls="panel-industrial" aria-selected="false" tabindex="-1">
+            <svg class="icon" aria-hidden="true"><use href="#i-factory"></use></svg> Industrial
+          </button>
+          <button class="tab" type="button" role="tab" id="tab-rural" aria-controls="panel-rural" aria-selected="false" tabindex="-1">
+            <svg class="icon" aria-hidden="true"><use href="#i-sprout"></use></svg> Rural
+          </button>
+        </div>
+
+        <!-- Painel: Residencial -->
+        <div class="tabpanel" role="tabpanel" id="panel-residencial" aria-labelledby="tab-residencial" tabindex="0">
+          <div class="tabpanel__body">
+            <h3 class="h3">Energia solar residencial</h3>
+            <p class="prose">Chega de se preocupar com a bandeira vermelha ou de evitar o ar-condicionado no calor. Com um sistema fotovoltaico projetado para o perfil da sua casa, você reduz em até 95% a conta de luz já no primeiro mês e valoriza o seu imóvel, com parcelamento que cabe no orçamento da família.</p>
+            <ul class="checklist">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Economia real logo no primeiro mês</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Projeto para qualquer tipo de telhado</li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn--dark" href="#contato" data-segmento="residencial">Quero para minha casa</a>
+              <a class="link" href="solucoes.html#residencial">Ver detalhes</a>
+            </div>
+          </div>
+          <div class="tabpanel__visual scene">
+            <img src="assets/img/cenas/residencial.svg" alt="" width="400" height="300">
+          </div>
+        </div>
+
+        <!-- Painel: Comercial -->
+        <div class="tabpanel" role="tabpanel" id="panel-comercial" aria-labelledby="tab-comercial" tabindex="0" hidden>
+          <div class="tabpanel__body">
+            <h3 class="h3">Energia solar comercial e empresarial</h3>
+            <p class="prose">A conta de energia é um dos maiores custos fixos do seu negócio? Transforme essa despesa em investimento. Nossos projetos empresariais reduzem o custo operacional, aumentam sua margem de lucro e posicionam sua marca num futuro mais sustentável.</p>
+            <ul class="checklist">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Menor custo operacional</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Mais margem de lucro</li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn--dark" href="#contato" data-segmento="comercial">Quero para minha empresa</a>
+              <a class="link" href="solucoes.html#comercial">Ver detalhes</a>
+            </div>
+          </div>
+          <div class="tabpanel__visual scene">
+            <img src="assets/img/cenas/comercial.svg" alt="" width="400" height="300">
+          </div>
+        </div>
+
+        <!-- Painel: Industrial -->
+        <div class="tabpanel" role="tabpanel" id="panel-industrial" aria-labelledby="tab-industrial" tabindex="0" hidden>
+          <div class="tabpanel__body">
+            <h3 class="h3">Energia solar industrial</h3>
+            <p class="prose">Operações de grande consumo precisam de energia previsível e projetos robustos. Dimensionamos sistemas para a demanda da sua planta, reduzindo o custo de produção e aumentando a competitividade da sua indústria com energia limpa.</p>
+            <ul class="checklist">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Projetos de grande porte</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Previsibilidade de custos</li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn--dark" href="#contato" data-segmento="industrial">Quero para minha indústria</a>
+              <a class="link" href="solucoes.html#industrial">Ver detalhes</a>
+            </div>
+          </div>
+          <div class="tabpanel__visual scene">
+            <img src="assets/img/cenas/industrial.svg" alt="" width="400" height="300">
+          </div>
+        </div>
+
+        <!-- Painel: Rural -->
+        <div class="tabpanel" role="tabpanel" id="panel-rural" aria-labelledby="tab-rural" tabindex="0" hidden>
+          <div class="tabpanel__body">
+            <h3 class="h3">Energia solar rural e agronegócio</h3>
+            <p class="prose">Propriedades rurais, chácaras e fazendas no DF e Entorno ganham autonomia e previsibilidade com energia limpa. Reduza os custos com irrigação, resfriamento, maquinário e iluminação, com energia constante para manter a produção rendendo.</p>
+            <ul class="checklist">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Irrigação e resfriamento</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Autonomia no campo</li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn--dark" href="#contato" data-segmento="rural">Quero para minha propriedade</a>
+              <a class="link" href="solucoes.html#rural">Ver detalhes</a>
+            </div>
+          </div>
+          <div class="tabpanel__visual scene">
+            <img src="assets/img/cenas/rural.svg" alt="" width="400" height="300">
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ====================================================================
+         SIMULADOR DE ECONOMIA
+         Os cálculos ficam em js/home.js (constante REDUCAO_MAXIMA).
+         ==================================================================== -->
+    <section class="section section--ink" id="simulador" aria-labelledby="simulador-title">
+      <div class="shell sim" data-sim>
+        <div class="sim__intro">
+          <h2 class="h2" id="simulador-title">Quanto o sol pode tirar da sua conta?</h2>
+          <p class="lead">Digite ou arraste o valor médio que você paga por mês. O resultado é o ponto de partida do seu projeto.</p>
+
+          <div class="sim__control">
+            <label for="sim-valor">Sua conta de luz média</label>
+            <div class="money">
+              <span aria-hidden="true">R$</span>
+              <input id="sim-valor" type="text" inputmode="numeric" autocomplete="off" value="450" aria-describedby="sim-nota" data-sim-input>
+            </div>
+            <input class="range" id="sim-range" type="range" min="100" max="5000" step="50" value="450" aria-label="Ajustar valor da conta de luz" data-sim-range>
+            <div class="range-scale num" aria-hidden="true"><span>R$ 100</span><span>R$ 5.000</span></div>
+          </div>
+        </div>
+
+        <div class="sim__result">
+          <dl class="sim__big">
+            <dt>Economia estimada de até</dt>
+            <dd class="num"><span data-sim-month>R$ 428</span> <small>por mês</small></dd>
+          </dl>
+
+          <dl class="sim__stats">
+            <div>
+              <dt>Em 12 meses</dt>
+              <dd class="num" data-sim-year>R$ 5.130</dd>
+            </div>
+            <div>
+              <dt>Em 25 anos</dt>
+              <dd class="num" data-sim-total>R$ 128.250</dd>
+            </div>
+          </dl>
+
+          <div class="bars" aria-hidden="true">
+            <div class="bar">
+              <span class="bar__label">Conta hoje</span>
+              <span class="bar__value num" data-sim-now>R$ 450</span>
+              <span class="bar__track"><span class="bar__fill" data-sim-bar-now></span></span>
+            </div>
+            <div class="bar bar--solar">
+              <span class="bar__label">Com energia solar</span>
+              <span class="bar__value num" data-sim-after>R$ 23</span>
+              <span class="bar__track"><span class="bar__fill" data-sim-bar-after></span></span>
+            </div>
+          </div>
+
+          <button class="btn btn--primary btn--block" type="button" data-sim-cta>
+            Quero esse projeto
+            <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </button>
+
+          <p class="sim__note" id="sim-nota">
+            Estimativa com base na redução de até 95% da conta. O valor final depende da análise do seu consumo
+            e da taxa mínima da distribuidora, e não considera reajustes de tarifa.
+          </p>
+
+          <!-- Anuncia o resultado para leitores de tela (com atraso, sem poluir) -->
+          <p class="sr-only" aria-live="polite" data-sim-live></p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ====================================================================
+         VANTAGENS
+         ==================================================================== -->
+    <section class="section" id="vantagens" aria-labelledby="vantagens-title">
+      <div class="shell advantages">
+        <div class="advantages__intro">
+          <h2 class="h2" id="vantagens-title">Um investimento que se paga sozinho</h2>
+          <p class="lead">Mais que sustentabilidade: energia solar é troca. Você deixa de pagar à distribuidora e passa a pagar por um sistema que é seu.</p>
+        </div>
+
+        <ol class="adv-list">
+          <li>
+            <p class="adv-list__figure">5 <small>anos</small></p>
+            <div>
+              <h3 class="h3">Retorno do investimento</h3>
+              <p class="prose">Em média, o sistema se paga em cerca de 5 anos. Depois disso, a economia continua por décadas.</p>
+            </div>
+          </li>
+          <li>
+            <p class="adv-list__figure">60x</p>
+            <div>
+              <h3 class="h3">Pagamento facilitado</h3>
+              <p class="prose">Realize seu projeto sem apertar o orçamento: financiamento em até 60x ou parcelamento em até 21x no cartão de crédito.</p>
+            </div>
+          </li>
+          <li>
+            <p class="adv-list__figure">100%</p>
+            <div>
+              <h3 class="h3">Projeto sob medida</h3>
+              <p class="prose">Cada sistema é dimensionado para o seu perfil de consumo, para gerar o máximo e devolver o investimento mais rápido.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+
+    <!-- ====================================================================
+         CLIENTES — VÍDEOS DO INSTAGRAM
+         ------------------------------------------------------------------
+         COMO TROCAR OS VÍDEOS:
+         1. No Instagram, abra o vídeo (Reel ou post) e copie o link.
+            Ex.: https://www.instagram.com/reel/ABC123xyz/
+         2. Cole o link no href do <a class="reel"> correspondente.
+         3. Ajuste o título (<b>) e o local (<span>) do card.
+         4. (Opcional) Capa: salve uma imagem em assets/img/clientes/ e
+            informe o caminho em data-capa. Sem capa, aparece a textura padrão.
+
+         Com um link de vídeo, o clique abre o vídeo aqui mesmo, numa janela.
+         Com outro tipo de link (ex.: perfil), o clique abre o Instagram.
+         A grade está pensada para 4 vídeos (4 colunas no desktop, 2 no tablet).
+         ==================================================================== -->
+    <section class="section section--flush-top" id="clientes" aria-labelledby="clientes-title">
+      <div class="shell">
+        <div class="clients-head">
+          <div>
+            <h2 class="h2" id="clientes-title">Quem instalou, aprova e economiza</h2>
+            <p class="lead">Projetos de clientes da BSBtec, direto do nosso Instagram.</p>
+          </div>
+          <a class="link" href="https://www.instagram.com/bsbtecsolar/" target="_blank" rel="noopener">
+            Ver mais no @bsbtecsolar
+            <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+          </a>
+        </div>
+
+        <ul class="reels" data-reels>
+          <li>
+            <a class="reel" href="https://www.instagram.com/p/DOotphYETvL/" target="_blank" rel="noopener" data-reel data-capa="assets/img/clientes/capa-1.jpg">
+              <span class="reel__placeholder" aria-hidden="true"></span>
+              <svg class="reel__ig icon" aria-hidden="true"><use href="#i-instagram"></use></svg>
+              <span class="reel__meta">
+                <span class="reel__text"><b>Lavanderia Cristalina</b><span>Depoimento · comercial</span></span>
+                <span class="reel__play" aria-hidden="true"><svg class="icon icon--fill"><use href="#i-play"></use></svg></span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="reel" href="https://www.instagram.com/p/DVLp4Btjjq2/" target="_blank" rel="noopener" data-reel data-capa="assets/img/clientes/capa-2.jpg">
+              <span class="reel__placeholder" aria-hidden="true"></span>
+              <svg class="reel__ig icon" aria-hidden="true"><use href="#i-instagram"></use></svg>
+              <span class="reel__meta">
+                <span class="reel__text"><b>Lenno Ferreira</b><span>Depoimento do cliente</span></span>
+                <span class="reel__play" aria-hidden="true"><svg class="icon icon--fill"><use href="#i-play"></use></svg></span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="reel" href="https://www.instagram.com/reel/DP4lzj3EY7G/" target="_blank" rel="noopener" data-reel data-capa="assets/img/clientes/capa-3.jpg">
+              <span class="reel__placeholder" aria-hidden="true"></span>
+              <svg class="reel__ig icon" aria-hidden="true"><use href="#i-instagram"></use></svg>
+              <span class="reel__meta">
+                <span class="reel__text"><b>Instalação no Alphaville</b><span>Projeto residencial</span></span>
+                <span class="reel__play" aria-hidden="true"><svg class="icon icon--fill"><use href="#i-play"></use></svg></span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="reel" href="https://www.instagram.com/p/DPoX9C4kc_1/" target="_blank" rel="noopener" data-reel data-capa="assets/img/clientes/capa-4.jpg">
+              <span class="reel__placeholder" aria-hidden="true"></span>
+              <svg class="reel__ig icon" aria-hidden="true"><use href="#i-instagram"></use></svg>
+              <span class="reel__meta">
+                <span class="reel__text"><b>Entrega de sistema</b><span>Gera ~1.000 kWh por mês</span></span>
+                <span class="reel__play" aria-hidden="true"><svg class="icon icon--fill"><use href="#i-play"></use></svg></span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Janela que exibe o vídeo do Instagram sem sair do site -->
+    <dialog class="reel-dialog" aria-label="Vídeo do cliente" data-reel-dialog>
+      <div class="reel-dialog__frame">
+        <iframe src="about:blank" title="Vídeo do Instagram" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" data-reel-frame></iframe>
+      </div>
+      <div class="reel-dialog__bar">
+        <a class="link" href="https://www.instagram.com/bsbtecsolar/" target="_blank" rel="noopener" data-reel-link>
+          Abrir no Instagram
+          <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+        </a>
+        <button class="reel-dialog__close" type="button" data-reel-close>
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+          Fechar
+        </button>
+      </div>
+    </dialog>
+
+
+    <!-- ====================================================================
+         COMO FUNCIONA
+         ==================================================================== -->
+    <section class="section section--flush-top" id="como-funciona" aria-labelledby="processo-title">
+      <div class="shell">
+        <div class="section-head">
+          <h2 class="h2" id="processo-title">Do orçamento à conta reduzida</h2>
+          <p>Você acompanha cada etapa. A gente cuida da parte técnica e da burocracia com a distribuidora.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step__n">01</span>
+            <h3 class="h3">Análise da sua conta</h3>
+            <p>Entendemos seu consumo e o espaço disponível, pelo WhatsApp ou em visita técnica.</p>
+          </li>
+          <li class="step">
+            <span class="step__n">02</span>
+            <h3 class="h3">Projeto sob medida</h3>
+            <p>Dimensionamos o sistema e apresentamos a proposta com a economia estimada e as formas de pagamento.</p>
+          </li>
+          <li class="step">
+            <span class="step__n">03</span>
+            <h3 class="h3">Instalação</h3>
+            <p>Nossa equipe instala o sistema com segurança, no telhado, na laje ou em solo.</p>
+          </li>
+          <li class="step">
+            <span class="step__n">04</span>
+            <h3 class="h3">Homologação e geração</h3>
+            <p>Cuidamos da aprovação junto à distribuidora. Com o sistema ligado, a economia aparece na conta.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+
+    <!-- ====================================================================
+         CONTATO
+         O formulário monta uma mensagem e abre o WhatsApp (js/home.js).
+         ==================================================================== -->
+    <section class="section section--flush-top" id="contato" aria-labelledby="contato-title">
+      <div class="shell contact">
+        <div class="contact__intro">
+          <h2 class="h2" id="contato-title">Receba seu projeto e veja quanto você pode economizar</h2>
+          <p class="lead">Preencha o formulário e nossa equipe responde pelo WhatsApp com os próximos passos.</p>
+
+          <dl class="info">
+            <div>
+              <svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>
+              <dt>Atendimento</dt>
+              <dd>Brasília – DF e Entorno</dd>
+            </div>
+            <div>
+              <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+              <dt>Horário</dt>
+              <dd>Seg a sex, 08h às 18h · Sáb, 08h às 12h</dd>
+            </div>
+            <div>
+              <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+              <dt>WhatsApp e telefone</dt>
+              <dd><a href="https://wa.me/5561999898747" target="_blank" rel="noopener">(61) 99989-8747</a></dd>
+            </div>
+            <div>
+              <svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg>
+              <dt>Instagram</dt>
+              <dd><a href="https://www.instagram.com/bsbtecsolar/" target="_blank" rel="noopener">@bsbtecsolar</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="form" id="contact-form" novalidate data-contact-form>
+          <div>
+            <h3 class="h3 form__title">Orçamento grátis</h3>
+            <p class="label">Leva menos de um minuto.</p>
+          </div>
+
+          <div class="field">
+            <label for="f-nome">Nome</label>
+            <input id="f-nome" name="nome" type="text" autocomplete="name" placeholder="Como podemos te chamar?" required aria-describedby="f-nome-erro">
+            <p class="field__error" id="f-nome-erro" data-error-for="nome"></p>
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="f-whats">WhatsApp</label>
+              <input id="f-whats" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(61) 90000-0000" required aria-describedby="f-whats-erro" data-mask="phone">
+              <p class="field__error" id="f-whats-erro" data-error-for="whatsapp"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-conta">Conta de luz média <small>(opcional)</small></label>
+              <input id="f-conta" name="conta" type="text" inputmode="numeric" placeholder="R$ 500" data-mask="money">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f-tipo">Tipo de projeto</label>
+            <select id="f-tipo" name="tipo">
+              <option value="residencial">Residencial</option>
+              <option value="comercial">Comercial / Empresarial</option>
+              <option value="industrial">Industrial</option>
+              <option value="rural">Rural / Agronegócio</option>
+              <option value="manutencao">Manutenção, limpeza e ampliação</option>
+            </select>
+          </div>
+
+          <button class="btn btn--primary btn--block" type="submit">
+            <svg class="icon icon--fill" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+            Enviar pelo WhatsApp
+          </button>
+
+          <p class="form__note">Abrimos uma conversa no WhatsApp com seus dados já preenchidos.</p>
+          <div class="form__success" role="status" hidden data-form-success></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ======================================================================
+       RODAPÉ
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="site-footer__grid">
+        <div class="footer-brand">
+          <img src="assets/img/logo-simbolo.png" alt="" width="160" height="163">
+          <div>
+            <b>BSBtec Solar</b>
+            Solução em energia renovável
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h2>Navegação</h2>
+          <ul>
+            <li><a href="solucoes.html">Soluções</a></li>
+            <li><a href="#simulador">Simulador de economia</a></li>
+            <li><a href="#clientes">Clientes</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2>Contato</h2>
+          <ul>
+            <li><a href="https://wa.me/5561999898747" target="_blank" rel="noopener">(61) 99989-8747</a></li>
+            <li><a href="https://www.instagram.com/bsbtecsolar/" target="_blank" rel="noopener">@bsbtecsolar</a></li>
+            <li>Brasília – DF e Entorno</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> BSBtec Solar. Todos os direitos reservados.</p>
+        <p>Seg a sex, 08h às 18h · Sáb, 08h às 12h</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Mobile: barra fixa com as duas ações principais -->
+  <div class="actionbar" data-actionbar>
+    <a class="btn btn--primary" href="#contato">Pedir orçamento grátis</a>
+    <a class="btn actionbar__wa" href="https://wa.me/5561999898747" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+      <svg class="icon icon--fill" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+    </a>
+  </div>
+
+  <!-- Desktop: botão flutuante do WhatsApp -->
+  <a class="wa-float" href="https://wa.me/5561999898747" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+    <svg class="icon icon--fill" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+  </a>
+</body>
+</html>
